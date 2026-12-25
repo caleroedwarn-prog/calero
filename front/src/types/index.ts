@@ -1,17 +1,17 @@
 export type TrackSource = "local" | "online";
 
 export type Track = {
-    id : number,
+    id : string,
     title: string,
     artistId: string,
     albumId: string,
     duration: number,
-    artwork?: string,
     source: string,
     trackNumber: number,
+    artistName: string,
+    albumTitle: string,
+    uri: string,
     addedAt: number,
-    year?: number,
-    genre?: string
 }
 
 export type Album ={
@@ -21,7 +21,7 @@ export type Album ={
     artistName: string,
     artwork?: string,
     year?: number,
-    trackIds: string 
+    trackIds: string[] 
 }
 
 export type Artist = {
