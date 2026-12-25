@@ -21,7 +21,7 @@ export type Album ={
     artistName: string,
     artwork?: string,
     year?: number,
-    trackIds: string[] 
+    trackIds: string 
 }
 
 export type Artist = {
